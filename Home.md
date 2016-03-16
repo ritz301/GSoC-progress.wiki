@@ -83,7 +83,7 @@ class Asset(models.Model):
 	    ...
 	    super(Asset, self).save(*args, **kwargs)
 ```
-The first thing we need to get started on our Web API is to provide a way of serializing and deserializing the snippet instances into representations such as `json`. We can do this by simply adding a serializer class as shown.
+The first thing we need to get started on our Web API is to provide a way of serializing and deserializing the asset instances into representations such as `json`. We can do this by simply adding a serializer class as shown.
 ```
 class SnippetSerializer(serializers.ModelSerializer):
     class Meta:
