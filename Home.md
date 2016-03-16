@@ -51,9 +51,9 @@ The structure of the UI will have 3 main sections:
 
  This section will enable the user to draw strokes over a chosen background image which will be in a    OneToOne-relationship with corresponding comment. The drawn strokes are later saved as a vector graphic serialized to JSON. A sample preview of the created annotation is shown:
 
-![Asset annotation sample preview](http://ritz301.net23.net/test/anno1.jpg)
+ ![Asset annotation sample preview](http://ritz301.net23.net/test/anno1.jpg)
 
-As you can infer, the user is allowed to draw strokes with a particular color and stroke size. The user can also select a background image to be saved with that drawn stroke. I have created a live demo of the mentioned as discussed in the IRC: [Create an annotation](http://ritz301.net23.net/test/test.html) 
+ As you can infer, the user is allowed to draw strokes with a particular color and stroke size. The user can also select a background image to be saved with that drawn stroke. I have created a live demo of the mentioned as discussed in the IRC: [Create an annotation](http://ritz301.net23.net/test/test.html) 
 
 * **Comments section**
 
