@@ -155,4 +155,5 @@ to see the specific functions user is authorised to perform. It's sufficient to 
 
 #### Phase 3: Integration of the UI and the API
 
-The final work. It mainly involves integrating the Django API User functionalities with the User Interface created in `Phase 1`. This can be done with the use of Django’s template system to separate the design from Python by creating a template that the view can use.
+The final work. It mainly involves integrating the Django API User functionalities created in `Phase 2` with the User Interface created in `Phase 1`. This can be done with the use of Django’s template system to separate the design from Python by creating a template that the view can use. 
+
