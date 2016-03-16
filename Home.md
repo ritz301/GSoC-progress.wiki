@@ -55,6 +55,8 @@ The structure of the UI will have two major sections:
 
  As you can infer, the user is allowed to draw strokes with a particular color and stroke size. The user can also select a background image to be saved with that drawn stroke. I have created a [**live demo**](http://ritz301.net23.net/test/test.html) of the mentioned as discussed in the IRC.
 
+ Many more features can be added here. (Putting a text on the image, drawing a straight line, rectangle,circle etc.). 
+
  In the live demo, I have also created options for *serializing* and *deserializing* the drawn annotation for now. It serializes the drawn strokes to JSON and displays the result and vice-versa. This will not be a part of the final UI (rather handled internally).
 
 * **Comments section**
@@ -63,6 +65,22 @@ The structure of the UI will have two major sections:
  
 #### Phase 2: Designing the REST API with Django
 
+This is the core part of the project. The serialized vector graphic from the UI will be stored with an asset ID along with the relevant information (Title + JSON + Image + Comment) via Django models. A simple definition of the model class is shown: 
+
+```
+class Asset(models.Model):
+    created = models.DateTimeField(auto_now_add=True)
+    title = models.CharField(max_length=100, blank=True, default='')
+    comments = models.TextField()
+    json = models.TextField()
+    pic = models.ImageField("Image", upload_to="images/") 
+    owner = models.ForeignKey('auth.User', related_name='assets')
+    class Meta:
+        ordering = ('created',)
+    def save(self, *args, **kwargs):
+	    ...
+	    super(Asset, self).save(*args, **kwargs)
+```
 
 #### Phase 3: Integration of the UI and the API
 
