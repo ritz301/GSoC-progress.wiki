@@ -120,9 +120,10 @@ def asset_list(request):
             return JSONResponse(serializer.data, status=201)
         return JSONResponse(serializer.errors, status=400)
 ```    
-Now for retrieving, updating or deleting a particular asset we require separate endpoints (like `.../assets/1`) handling the `GET`, `PUT` and `DELETE` HTML requests. This can be handled by adding the following function-based view:
+Now for retrieving, updating or deleting a particular asset we require separate endpoints (like `.../assets/1`) handling the `GET`, `PUT` and `DELETE` requests. This can be handled by adding the following function-based view:
 
 ```
+@csrf_exempt
 def asset_detail(request, pk):
     """
     Retrieve, update or delete an asset instance.
