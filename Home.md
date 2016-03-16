@@ -61,7 +61,7 @@ The structure of the UI will have two major sections:
 
 * **Comments section**
 
- This will be a forum-like-structure where each comment is linked to an annotation which will be displayed on the annotation section when the user selects it. Above this, there will be a set actions user can perform after/before selecting a comment. ( Add, Edit, Update, Delete etc. ). The user will also be allowed to arrange the comments in chronological or in any desired order. Every element of the UI will be a REST element.
+ This will be a forum-like-structure where each comment is linked to an annotation which will be displayed on the annotation section when the user selects it. Above this, there will be a set actions user can perform after/before selecting a comment. ( `Add`, `Edit`, `Update`, `Delete` etc. ). The user will also be allowed to arrange the comments in chronological or in any desired order. This section will finally have a `Submit` button which will first validate & then send an `Ajax POST` request to the API endpoint `.../assets/` to make the changes in the Database. Every element of this UI will be a REST element.
  
 #### Phase 2: Designing the REST API with Django
 
@@ -85,10 +85,10 @@ Next major milestone would be creating various much needed API endpoints to disp
 
     .../assets/2/image__png/256/256/interlaced
 
-This will display only the image part of the asset. To display the complete asset annotation, we can have a different API end point something like this:
+This will display only the image part of the asset. To display the complete asset annotation, we can have a different API endpoint something like this:
 
     .../assets/2/cimage__png/256/256/interlaced
- 
 
+ 
 #### Phase 3: Integration of the UI and the API
 
