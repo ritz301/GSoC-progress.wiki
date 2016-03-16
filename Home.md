@@ -61,7 +61,7 @@ The structure of the UI will have two major sections:
 
 * **Comments section**
 
- This will be a forum-like-structure where each comment is linked to an annotation which will be displayed on the annotation section when the user selects it. Above this, there will be a set actions user can perform after/before selecting a comment. ( `Add`, `Edit`, `Update`, `Delete` etc. ). The user will also be allowed to arrange the comments in chronological or in any desired order. This section will finally have a `Submit` button which will first validate & then send an `Ajax POST` request to the API endpoint `.../assets/` to make the changes in the Database. 
+ This will be a forum-like-structure where each comment is linked to an annotation which will be displayed on the annotation section when the user selects it. Above this, there will be a set actions user can perform after/before selecting a comment. ( `Add`, `Edit`, `Update`, `Delete` etc. ). The user will also be allowed to arrange the comments in chronological or in any desired order. Finally, this section will have a `Submit` button which will first validate & then send an `Ajax POST` request to the API endpoint `.../assets/` to make the changes in the Database. 
 
 Every element of the UI will be a REST element.
  
