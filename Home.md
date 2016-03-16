@@ -148,9 +148,9 @@ def asset_detail(request, pk):
         asset.delete()
         return Response(status=status.HTTP_204_NO_CONTENT)
 ``` 
-I have created a [**live demo**](http://45.55.91.182:8080/) of the above mentioned as discussed on IRC. You can login as:    
+I have created a [**live demo**](http://45.55.91.182:8080/) of the above mentioned as discussed on IRC using the default UI interface. You can login as:    
 `Username : user1`    
 `Password : password123`     
-to see the specific functions user is authorised to perform.
+to see the specific functions user is authorised to perform. It's sufficient to use the default `Django-admin` interface for the admin as discussed on IRC. So there is nothing much to do on admin part here.
 
 #### Phase 3: Integration of the UI and the API
