@@ -99,7 +99,7 @@ This will display only the image part of the asset. To display the complete asse
 
     .../assets/2/cimage__png/256/256/interlaced
 
-Next comes the API endpoints required for handling `GET` and `POST` on assets. This can be handled by adding the following function-based view:
+Next comes the API endpoints required for handling `GET` and `POST` requests on assets. This can be handled by adding the following function-based view:
 
 ```
 @csrf_exempt
