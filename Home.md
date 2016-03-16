@@ -85,5 +85,10 @@ Next major milestone would be creating various much needed API endpoints to disp
 
     .../assets/2/image__png/256/256/interlaced
 
+This will display only the image part of the asset. To display the complete asset annotation, we can have a different API end point something like this:
+
+    .../assets/2/cimage__png/256/256/interlaced
+ 
+
 #### Phase 3: Integration of the UI and the API
 
