@@ -50,7 +50,6 @@ The structure of the UI will have 3 main sections:
 * **Displayed Asset annotation preview**
 
  This section will enable the user to draw strokes over a chosen background image which will be in a    OneToOne-relationship with corresponding comment. 
-![Asset annotation sample preview](http://ritz301.net23.net/test/anno.jpg)
 
 * **Comments section**
 
