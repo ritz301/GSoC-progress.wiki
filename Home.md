@@ -53,7 +53,7 @@ The structure of the UI will have two major sections:
 
  ![Asset annotation sample preview](http://ritz301.net23.net/test/anno1.jpg)
 
- As you can infer, the user is allowed to draw strokes with a particular color and stroke size. The user can also select a background image to be saved with that drawn stroke. I have created a [**live demo**](http://ritz301.net23.net/test/test.html) of the mentioned as discussed in the IRC.
+ As you can infer, the user is allowed to draw strokes with a particular color and stroke size. The user can also select a background image to be saved with that drawn stroke. I have created a [**live demo**](http://ritz301.net23.net/test/test.html) of the mentioned as discussed on IRC.
 
  Also, there will be options which will specify the image format, size & type to be displayed in the assets preview. I can think of many more features to be added here. (Putting a text on the image, drawing a straight line, rectangle, circle etc.). 
 
@@ -83,7 +83,7 @@ class Asset(models.Model):
 	    ...
 	    super(Asset, self).save(*args, **kwargs)
 ```
-The first thing we need to get started on our Web API is to provide a way of serializing and deserializing the asset instances into representations such as `json`. We can do this by simply adding a serializer class as shown.
+The first thing we need to get started on our Web API is to provide a way of serializing and deserializing the asset instances into representations such as `json`. We can do this by simply adding a serializer class as shown:
 ```
 class AssetSerializer(serializers.ModelSerializer):
     class Meta:
@@ -148,5 +148,9 @@ def asset_detail(request, pk):
         asset.delete()
         return Response(status=status.HTTP_204_NO_CONTENT)
 ``` 
- 
+I have created a [**live demo**](http://45.55.91.182:8080/) of the above mentioned as discussed on IRC. You can login as: 
+`Username`: `user1`
+`Password`: `password123`
+to see the specifics function you are authorised to perform.
+
 #### Phase 3: Integration of the UI and the API
