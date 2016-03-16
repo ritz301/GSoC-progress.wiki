@@ -150,6 +150,7 @@ def asset_detail(request, pk):
 ``` 
 I have created a [**live demo**](http://45.55.91.182:8080/) of the above mentioned as discussed on IRC. You can login as:    
 `Username : user1    
+
 Password : password123`     
 to see the specifics function user is authorised to perform.
 
