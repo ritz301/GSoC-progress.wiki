@@ -53,7 +53,9 @@ The structure of the UI will have 3 main sections:
 
  ![Asset annotation sample preview](http://ritz301.net23.net/test/anno1.jpg)
 
- As you can infer, the user is allowed to draw strokes with a particular color and stroke size. The user can also select a background image to be saved with that drawn stroke. I have created a live demo of the mentioned as discussed in the IRC: [Create an annotation](http://ritz301.net23.net/test/test.html) 
+ As you can infer, the user is allowed to draw strokes with a particular color and stroke size. The user can also select a background image to be saved with that drawn stroke. I have created a [live demo](http://ritz301.net23.net/test/test.html) of the mentioned as discussed in the IRC.
+
+In the live demo, I have also created options for serializing and deserializing the drawn annotation for now. It serializes the drawn strokes to JSON and displays the result and vice-versa. This will not be a part of the final UI (rather handled internally).
 
 * **Comments section**
 
