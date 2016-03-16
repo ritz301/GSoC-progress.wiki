@@ -59,8 +59,10 @@ The structure of the UI will have two major sections:
 
 * **Comments section**
 
- This will be a forum-like-structure where each comment is linked to an annotation which will be displayed on the annotation section when the user selects it. Above this, there will be a set actions user can perform after/before selecting a comment. ( Add, Edit, Update, Delete etc. )
+ This will be a forum-like-structure where each comment is linked to an annotation which will be displayed on the annotation section when the user selects it. Above this, there will be a set actions user can perform after/before selecting a comment. ( Add, Edit, Update, Delete etc. ). The user will also be allowed to arrange the comments in chronological or in any desired order. Every element of the UI will be a REST element.
  
 #### Phase 2: Designing the REST API with Django
 
+
 #### Phase 3: Integration of the UI and the API
+
