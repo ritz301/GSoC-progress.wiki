@@ -83,7 +83,7 @@ class Asset(models.Model):
 ```
 Next major milestone would be creating various much needed API endpoints to display the assets to the user. Since we want the drawing to be recreated by any client with the least amount of data transfer or storage, this would require URLs with particular endpoints. For example, the url would go something like:
 
- .../assets/2/image__png/256/256/interlaced
+    .../assets/2/image__png/256/256/interlaced
 
 #### Phase 3: Integration of the UI and the API
 
