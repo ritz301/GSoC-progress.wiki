@@ -99,7 +99,7 @@ This will display only the image part of the asset. To display the complete asse
 
     .../assets/2/cimage__png/256/256/interlaced
 
-Next comes the API endpoints required for handling `GET` and `POST` requests on assets. This can be handled by adding the following function-based view:
+Next comes the API endpoints required for handling `GET` and `POST` requests on assets (`.../assets/`). This can be handled by adding the following function-based view:
 
 ```
 @csrf_exempt
@@ -120,5 +120,32 @@ def asset_list(request):
             return JSONResponse(serializer.data, status=201)
         return JSONResponse(serializer.errors, status=400)
 ```    
+Now for retrieving, updating or deleting a particular asset we require separate endpoints (like `.../assets/1`) handling the `GET`, `PUT` and `DELETE` HTML requests. This can be handled by adding the following function-based view:
+
+```
+def asset_detail(request, pk):
+    """
+    Retrieve, update or delete an asset instance.
+    """
+    try:
+        asset = Asset.objects.get(pk=pk)
+    except Asset.DoesNotExist:
+        return Response(status=status.HTTP_404_NOT_FOUND)
+
+    if request.method == 'GET':
+        serializer = AssetSerializer(asset)
+        return Response(serializer.data)
+
+    elif request.method == 'PUT':
+        serializer = AssetSerializer(asset, data=request.data)
+        if serializer.is_valid():
+            asset.save()
+            return Response(serializer.data)
+        return Response(serializer.errors, status=status.HTTP_400_BAD_REQUEST)
+
+    elif request.method == 'DELETE':
+        asset.delete()
+        return Response(status=status.HTTP_204_NO_CONTENT)
+``` 
  
 #### Phase 3: Integration of the UI and the API
