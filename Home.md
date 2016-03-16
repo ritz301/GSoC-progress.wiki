@@ -186,3 +186,5 @@ def cmod_image(request, pk=1, type="png", h="256", w="256"):
         }
         return HttpResponse(template.render(context, request))
 ```
+
+The context variables (say `img`) are rendered into templates (`assets/casset.html`) and can be accessed using `{{variable_name}}` inside (here `{{img}}`).
