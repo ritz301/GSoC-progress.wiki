@@ -49,7 +49,7 @@ My work can be divided into three phases.
 The structure of the UI will have 3 main sections:
 * **Displayed Asset annotation preview**
 
- This section will enable the user to draw strokes over a chosen background image which will be in a    *OneToOne-relationship* with corresponding comment. The drawn strokes are later saved as a vector graphic serialized to JSON. A sample preview of the created annotation is shown:
+ This section will enable the user to draw strokes over a chosen background image which will be in a    *OneToOne-relationship* with the corresponding comment. The drawn strokes are later saved as a vector graphic serialized to JSON. A sample preview of the created annotation is shown:
 
  ![Asset annotation sample preview](http://ritz301.net23.net/test/anno1.jpg)
 
