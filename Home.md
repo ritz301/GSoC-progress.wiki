@@ -149,8 +149,8 @@ def asset_detail(request, pk):
         return Response(status=status.HTTP_204_NO_CONTENT)
 ``` 
 I have created a [**live demo**](http://45.55.91.182:8080/) of the above mentioned as discussed on IRC. You can login as:    
-`Username`: `user1`    
-`Password`: `password123`     
+`Username : user1`    
+`Password : password123`     
 to see the specifics function user is authorised to perform.
 
 #### Phase 3: Integration of the UI and the API
