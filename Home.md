@@ -83,6 +83,14 @@ class Asset(models.Model):
 	    ...
 	    super(Asset, self).save(*args, **kwargs)
 ```
+The first thing we need to get started on our Web API is to provide a way of serializing and deserializing the snippet instances into representations such as `json`. We can do this by simply adding a serializer class as shown.
+```
+class SnippetSerializer(serializers.ModelSerializer):
+    class Meta:
+        model = Snippet
+        fields = ('id', 'title', 'comments', 'json', 'pic')
+```
+
 Next major milestone would be creating various much needed API endpoints to display the assets to the user. Since we want the drawing to be recreated by any client with the least amount of data transfer or storage, this would require URLs with particular endpoints (to specify transcode type, image size, image quality etc.). For example, to display annotation of size `256*256`, format `png` and type `interlaced` associated with assetID 2, the url would go something like:
 
     .../assets/2/image__png/256/256/interlaced
@@ -91,6 +99,26 @@ This will display only the image part of the asset. To display the complete asse
 
     .../assets/2/cimage__png/256/256/interlaced
 
+Next comes the API endpoints required for handling `GET` and `POST` on assets. This can be handled by adding the following function-based view:
+
+```
+@csrf_exempt
+def asset_list(request):
+    """
+    List all assets, or create a new asset.
+    """
+    if request.method == 'GET':
+        assets = Asset.objects.all()
+        serializer = AssetSerializer(assets, many=True)
+        return JSONResponse(serializer.data)
+
+    elif request.method == 'POST':
+        data = JSONParser().parse(request)
+        serializer = AssetSerializer(data=data)
+        if serializer.is_valid():
+            serializer.save()
+            return JSONResponse(serializer.data, status=201)
+        return JSONResponse(serializer.errors, status=400)
+```    
  
 #### Phase 3: Integration of the UI and the API
-
