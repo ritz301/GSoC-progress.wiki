@@ -155,5 +155,25 @@ to see the specific functions user is authorised to perform. It's sufficient to 
 
 #### Phase 3: Integration of the UI and the API
 
-The final work. It mainly involves integrating the Django API User functionalities created in `Phase 2` with the User Interface created in `Phase 1`. This can be done with the use of Django’s template system to separate the design from Python by creating a template that the view can use. 
+The final work. It mainly involves integrating the Django API User functionalities created in `Phase 2` with the User Interface created in `Phase 1`. This can be done with the use of `Django’s template system` to separate the design from Python by creating a template that the view can use. 
+
+Templates can be implemented by adding a function-based view and rendering the context (template variables) with it. A sample implementation of the idea is done here:
+
+```
+def mod_image(request, pk=1, type="png", h="256", w="256"):
+    try:
+        asset = Asset.objects.get(pk=pk)
+    except Asset.DoesNotExist:
+        return HttpResponse("Asset ID " + pk + " does not exist", status=status.HTTP_404_NOT_FOUND)
+
+    if request.method == 'GET':
+    	x =  asset.pic
+    	im = Image.open(x.path)
+    	infile = x.path
+    	f, e = os.path.splitext(infile)
+        outfile = f + "." + type
+        im.save(outfile, type)
+    	html = Template('<img src="../../../'+ x.name.split(".")[0] + "." + type + '" height="'+h+'" width="'+w+'" alt="Image" />')
+    	return HttpResponse(html.render(RequestContext(request)))
+```
 
