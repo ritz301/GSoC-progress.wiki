@@ -53,7 +53,7 @@ The structure of the UI will have 3 main sections:
 
 ![Asset annotation sample preview](http://ritz301.net23.net/test/anno1.jpg)
 
-As you can infer, the user is allowed to draw strokes with a particular color and stroke size. The user can also select a background image to be saved with that drawn stroke. 
+As you can infer, the user is allowed to draw strokes with a particular color and stroke size. The user can also select a background image to be saved with that drawn stroke. I have created a live demo of the mentioned as discussed in the IRC: [Create an annotation](http://ritz301.net23.net/test/test.html) 
 
 * **Comments section**
 
