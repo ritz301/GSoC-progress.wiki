@@ -158,11 +158,11 @@ to see the specific functions user is authorised to perform. It's sufficient to 
 The final work. It mainly involves integrating the Django API User functionalities created in `Phase 2` with the User Interface created in `Phase 1`. This can be done with the use of `Django’s template system` to separate the design from Python by creating a template that the view can use. 
 
 Templates can be implemented by adding a function-based view and rendering the context (asset details) with it. 
-Below is a small script for displaying the image for the URL endpoint defined by the regex  `r'^assets/(?P<pk>[0-9]+)/image__(?P<type>(jpe?g|png|gif|bmp)+)/(?P<h>[0-9]+)/(?P<w>[0-9]+)$'` using templates: 
+Below is a small script for displaying the image for the URL endpoint defined by the regex  `r'^assets/(?P<pk>[0-9]+)/cimage__(?P<type>(jpe?g|png|gif|bmp)+)/(?P<h>[0-9]+)/(?P<w>[0-9]+)$'` using templates: 
 
 
 ```
-def mod_image(request, pk, type="png", h="256", w="256"):    #default values set
+def cmod_image(request, pk=1, type="png", h="256", w="256"):
     try:
         asset = Asset.objects.get(pk=pk)
     except Asset.DoesNotExist:
@@ -175,6 +175,14 @@ def mod_image(request, pk, type="png", h="256", w="256"):    #default values set
     	f, e = os.path.splitext(infile)
         outfile = f + "." + type
         im.save(outfile, type)
-    	html = Template('<img src="../../../'+ x.name.split(".")[0] + "." + type + '" height="'+h+'" width="'+w+'" alt="Image" />')
-    	return HttpResponse(html.render(RequestContext(request)))
+        template = loader.get_template('assets/casset.html')
+        context = {
+            'img': x.name.split(".")[0] + "." + type,
+            'json': asset.json,
+            'h': h,
+            'w': w,
+            'comments': asset.comments,
+            'type': type,
+        }
+        return HttpResponse(template.render(context, request))
 ```
