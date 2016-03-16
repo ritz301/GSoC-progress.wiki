@@ -3,7 +3,7 @@
 * [Basic Information](#basic-information)
 * [Personal Background](#personal-background)
 * [The Project](#the-project)
-* [The Plan & Prototype](#prototype)
+* [The Plan & Prototype](#the-plan--prototype)
 * [Timeline (Tentative)](#timelinetentative)
 * [Notes](#notes)
 * [References](#references)
