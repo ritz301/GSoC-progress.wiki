@@ -49,8 +49,12 @@ My work can be divided into three phases.
 The structure of the UI will have 3 main sections:
 * **Displayed Asset annotation preview**
 
- This section will enable the user to draw strokes over a chosen background image which will be in a    OneToOne-relationship with corresponding comment. 
+ This section will enable the user to draw strokes over a chosen background image which will be in a    OneToOne-relationship with corresponding comment. The drawn strokes are later saved as a vector graphic serialized to JSON. A sample preview of the created annotation is shown:
+
 ![Asset annotation sample preview](http://ritz301.net23.net/test/anno1.jpg)
+
+As you can infer, the user is allowed to draw strokes with a particular color and stroke size. The user can also select a background image to be saved with that drawn stroke. 
+
 * **Comments section**
 
  This will be a forum-like-structure where each comment is linked to an annotation which will be displayed on the annotation section when the user selects it. 
@@ -63,4 +67,3 @@ The structure of the UI will have 3 main sections:
 #### Phase 2: Designing the REST API with Django
 
 #### Phase 3: Integration of the UI and the API
-
