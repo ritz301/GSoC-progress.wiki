@@ -55,7 +55,7 @@ The structure of the UI will have two major sections:
 
  As you can infer, the user is allowed to draw strokes with a particular color and stroke size. The user can also select a background image to be saved with that drawn stroke. I have created a [**live demo**](http://ritz301.net23.net/test/test.html) of the mentioned as discussed in the IRC.
 
- Many more features can be added here. (Putting a text on the image, drawing a straight line, rectangle,circle etc.). 
+ Also, there will be options which will specify the image format, size & type to be displayed in the assets preview. I can think of many more features to be added here. (Putting a text on the image, drawing a straight line, rectangle, circle etc.). 
 
  In the live demo, I have also created options for *serializing* and *deserializing* the drawn annotation for now. It serializes the drawn strokes to JSON and displays the result and vice-versa. This will not be a part of the final UI (rather handled internally).
 
@@ -74,13 +74,15 @@ class Asset(models.Model):
     comments = models.TextField()
     json = models.TextField()
     pic = models.ImageField("Image", upload_to="images/") 
-    owner = models.ForeignKey('auth.User', related_name='assets')
+    owner = models.ForeignKey('auth.User', related_name='assets')   
     class Meta:
         ordering = ('created',)
     def save(self, *args, **kwargs):
 	    ...
 	    super(Asset, self).save(*args, **kwargs)
 ```
+Next major milestone would be creating various much needed API endpoints to display the assets to the user. Since we want the drawing to be recreated by any client with the least amount of data transfer or storage, this would require URLs with particular endpoints. For example, the url would go something like:
+ .../assets/2/image__png/256/256/interlaced
 
 #### Phase 3: Integration of the UI and the API
 
