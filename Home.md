@@ -46,7 +46,7 @@ I know how to use Git and Github. If I am stuck, I go to Google and always come 
 My work can be divided into three phases.
 
 #### Phase 1: Designing the User Interface
-The structure of the UI will have 3 main sections:
+The structure of the UI will have two major sections:
 * **Displayed Asset annotation preview**
 
  This section will enable the user to draw strokes over a chosen background image which will be in a    *OneToOne-relationship* with the corresponding comment. The drawn strokes are later saved as a vector graphic serialized to JSON. A sample preview of the created annotation is shown:
@@ -55,16 +55,11 @@ The structure of the UI will have 3 main sections:
 
  As you can infer, the user is allowed to draw strokes with a particular color and stroke size. The user can also select a background image to be saved with that drawn stroke. I have created a [**live demo**](http://ritz301.net23.net/test/test.html) of the mentioned as discussed in the IRC.
 
- In the live demo, I have also created options for serializing and deserializing the drawn annotation for now. It serializes the drawn strokes to JSON and displays the result and vice-versa. This will not be a part of the final UI (rather handled internally).
+ In the live demo, I have also created options for *serializing* and *deserializing* the drawn annotation for now. It serializes the drawn strokes to JSON and displays the result and vice-versa. This will not be a part of the final UI (rather handled internally).
 
 * **Comments section**
 
- This will be a forum-like-structure where each comment is linked to an annotation which will be displayed on the annotation section when the user selects it. 
-
-
-* **Options section**
-
- This section will contain a list of actions the user can perform upon selecting a comment. 
+ This will be a forum-like-structure where each comment is linked to an annotation which will be displayed on the annotation section when the user selects it. Above this, there will be a set actions user can perform after/before selecting a comment. ( Add, Edit, Update, Delete etc. )
  
 #### Phase 2: Designing the REST API with Django
 
