@@ -3,7 +3,7 @@
 * [Basic Information](#basic-information)
 * [Personal Background](#personal-background)
 * [The Project](#the-project)
-* [Prototype](#prototype)
+* [The Plan & Prototype](#prototype)
 * [Timeline (Tentative)](#timelinetentative)
 * [Notes](#notes)
 * [References](#references)
@@ -41,7 +41,7 @@ I know how to use Git and Github. If I am stuck, I go to Google and always come 
 
 ……
 
-##The Plan
+##The Plan & Prototype
 
 My work can be divided into three phases.
 
