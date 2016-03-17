@@ -193,9 +193,10 @@ Similar process can be used to integrate other views with the Django Rest API.
 
 #Timeline
 
-* **Note 1:** I have no major commitments for this summer and I am positive that I will be able to contribute for about 40-50 hours a week for the project. I will try my best to learn as much as I can, during the project. 
-
-* **Note 2:** I am very enthusiastic about my work being beneficial to other people in the open source community. I'll keep on seeing the work done by me and fixing issues if they emerge in future.
+### Notes
+  * I have no major commitments for this summer and I am positive that I will be able to contribute for about 40-50 hours a week for the project. I will try my best to learn as much as I can, during the project. 
+  
+  * I am very enthusiastic about my work being beneficial to other people in the open source  community. I'll keep on seeing the work done by me and fixing issues if they emerge in future.
 
 
 
