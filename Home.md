@@ -120,7 +120,7 @@ def asset_list(request):
             return JSONResponse(serializer.data, status=201)
         return JSONResponse(serializer.errors, status=400)
 ```    
-Now for retrieving, updating or deleting a particular asset we require separate endpoints (like `.../assets/1`) handling the `GET`, `PUT` and `DELETE` requests. This can be achieved by adding the following function-based view:
+Now for retrieving, updating or deleting a particular asset we require separate endpoints (like `.../assets/1`) handling the `GET`, `PUT` and `DELETE` requests. This can be handled by adding the following function-based view:
 
 ```
 @csrf_exempt
@@ -194,63 +194,59 @@ Similar process can be used to integrate other views with the Django Rest API.
 
 #Timeline (Tentative)
 
-**Community Bonding Period (27 April - 25 May)**
+**Community Bonding Period (April 22 - May 22)**
 
 **Goal**: Community Bonding
 
-* The principle focus in this period would be studying in detail, the functionalities of NetworkX, making notes, so as to compare them with that of the add-ons.
-
-* I'll ask guidance from my mentor upon the functioning of the add-on because that is the most crucial part of my project.
+* The principle focus in this period would be studying in detail the Django Project & other projects within Peragro. It'll also involve making notes & interacting with different contributors.
 
 * If possible, I would also start coding in this phase only, so that I get a head-start
 
-**Week 1 - Week 2 (25 May - 9 June)**
+**Week 1 - Week 3 (23 May - 12 June)**
 
-**Goal**: Creating the add-on system
+**Goal**: Creating the User Interface Skeletal
 
-* I'll create the general add-on system skeletal. I'll finish when NetworkX will be ready to be implemented with add-ons.
+* I'll create the general UI skeletal. It will have a basic design and will cover most of the front end functionalities.
 
-* I'll also draw the skeletal of the sub-repositories. By this week, the first `networkx-<add-on>` will be hosted on Github.
+* The basic design will involve the Asset annotation preview and the Comments section. This work will be hosted on github by the end of this period.
+* I'll out from 29 May to 5 June on a vacation as informed in IRC. I'll cover this vacation work during this period itself. 
 
-**Week 3 - Week 4 (10 June - 26 June)**
+**Week 4 - Week 5 (13 June - 26 June)**
 
-**Goal**: Implementing METIS
+**Goal**: Completing the User Interface design
 
-* I'll start first with implementing METIS. I'll take [ysitu's](https://www.github.com/ysitu) [work](https://github.com/ysitu/networkx/commit/bd0cf745e327e8410290f5b8f21f98e1d836b59a) as my starting point.
-
-* In this period, I'll be writing Python wrappers of METIS graph partitioning functions.
-
-* I'll also be writing tests along with it
+* This will basically involve putting all elements together in an elegant way.
+* It will probably involve the use of Materialize/Bootstrap CSS frameworks. This work will be hosted on github by the end of this week.
 
 **Mid term Evaluation**
 
-* Having fully functioning add-on sytem with one nontrivial add-on working properly.
+* A proper user interface with all front end functions working nicely.
 
-* Fix bugs if any
+**Week 6 (27 June - 3 July)**
 
-**Week 5 - Week 7 (27 June - 17 July)**
+**Goal**: Setup the Django model & Database
 
-**Goal**: Modifying Lemon Graph Library for use
+* Backbone of the project.
+* This would involve setting up model & serializer classes in Peragro Django Project. 
 
-* Lemon Graph Library has more varied functionalities. This period will be dedicated to studying and modifying the functions to be used.
+**Week 7 - Week 9 (4 July - 24 July)**
 
-* As soon as I'll finish modifying the Lemon graph packages, I'll head forward to write code to NetworkX.
+**Goal**: Adding & setting up relevant API endpoints    
+          Adding function-based views for handling HTML requests
 
-**Week 8 - Week 10 (18 July - 7 August)**
+* In this period I'll be writing routing schemes for the root and the API as described in `Phase 2`. 
+* The work will be hosted on Github by the end of this week.
 
-**Goal**: Writing code to NetworkX, Writing tests
+**Week 10 - Week 11  (24 July - 7 August)**
 
-* In this period I'll be writing Python wrappers of Lemon Graph library functions
+**Goal**: Adding authentication & permissions    
+          Handling exceptional cases     
 
-* Finishing the add-on after writing tests
+* Adding user authentication & permissions
+* Adding Admin Interface
+* Finishing/fixing bugs for existing features so far.
 
-**Week 11 - Week 12 (8 August - 21 August)**
-
-**Goal**: Working with NetworkX-Matplotlib
-
-* Remove NetworkX drawing package out of the proper package and implement it as a add-on for NetworkX while it being hosted on github under the umbrella of NetworkX.
-
-* Finishing/fixing bugs for existing add-ons so far.
+**Week 12 - Week 13  (8 August - 22 August)**
 
 ### Post GSoC    
 
