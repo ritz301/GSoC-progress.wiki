@@ -4,7 +4,7 @@
 * [Personal Background](#personal-background)
 * [The Project](#the-project)
 * [The Plan & Prototype](#the-plan--prototype)
-* [Timeline](#timeline)
+* [Timeline (Tentative)](#timeline-tentative)
 * [Notes](#notes)
 * [References](#references)
 
@@ -191,12 +191,11 @@ The context variables (say `img`) are rendered into templates (`assets/casset.ht
 
 Similar process can be used to integrate other views with the Django Rest API.
 
-#Timeline
+#Timeline (Tentative)
 
 ### Notes
   * I have no major commitments for this summer and I am positive that I will be able to contribute for about 40-50 hours a week for the project. I will try my best to learn as much as I can, during the project. 
   
   * I am very enthusiastic about my work being beneficial to other people in the open source  community. I'll keep on seeing the work done by me and fixing issues if they emerge in future.
-
 
 
