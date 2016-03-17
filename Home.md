@@ -4,7 +4,7 @@
 * [Personal Background](#personal-background)
 * [The Project](#the-project)
 * [The Plan & Prototype](#the-plan--prototype)
-* [Timeline (Tentative)](#timelinetentative)
+* [Timeline](#timeline)
 * [Notes](#notes)
 * [References](#references)
 
@@ -191,6 +191,6 @@ The context variables (say `img`) are rendered into templates (`assets/casset.ht
 
 Similar process can be used to integrate other views with the Django Rest API.
 
-#Timeline (Tentative)
+#Timeline
 
 ...  
