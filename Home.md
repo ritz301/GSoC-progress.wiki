@@ -252,7 +252,7 @@ Similar process can be used to integrate other views with the Django Rest API.
 
 * Finishing/fixing bugs for existing add-ons so far.
 
-**Post GSoC**    
+#### Post GSoC    
 
 Continue working over the Django project forever. I'll love to see future implementations on it.
 
