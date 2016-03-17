@@ -196,6 +196,6 @@ Similar process can be used to integrate other views with the Django Rest API.
 * **Note 1:** I have no major commitments for this summer and I am positive that I will be able to contribute for about 40-50 hours a week for the project. I will try my best to learn as much as I can, during the project. My summer vacation starts on 30th April. Hence, I will start coding a month earlier than the GSoC coding period, effectively giving me 4 months to complete the project. Though my classes start in mid July, it won't be an issue as I won't have any tests or exams then.
 
 * **Note 2:** I am very enthusiastic about my work being beneficial to other people in the open source community. I'll keep on seeing the work done by me and fixing issues if they emerge in future.
-...  
+
 
 
