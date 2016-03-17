@@ -157,8 +157,6 @@ to see the specific functions user is authorised to perform. It's sufficient to 
 
 The final work. It mainly involves integrating the Django API User functionalities created in `Phase 2` with the User Interface created in `Phase 1`. This can be done with the use of `Django’s template system` to separate the design from Python by creating a template that the view can use. 
 
-The reason I've kept this part separately rather than in `Phase 1 & 2` itself is to avoid complications at first. The idea is that each small part would be easy to grasp and can be easily solved. Rather than focusing on handling everything together at same time, I can focus more on the main segment of that phase. 
-
 Templates can be implemented by adding a function-based view and rendering the context (asset details) with it. 
 Below is a small script for displaying the image for the URL endpoint defined by the regex  `r'^assets/(?P<pk>[0-9]+)/cimage__(?P<type>(jpe?g|png|gif|bmp)+)/(?P<h>[0-9]+)/(?P<w>[0-9]+)$'` using templates: 
 
