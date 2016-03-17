@@ -252,15 +252,12 @@ Similar process can be used to integrate other views with the Django Rest API.
 
 * Finishing/fixing bugs for existing add-ons so far.
 
-**Future Work -** Continue working over the add-on system forever. I'll love to see future implementations on it.
+**Future Work -** Continue working over the Django project forever. I'll love to see future implementations on it.
 
-I'll be writing my notes through out the progress. Later on I'll write IPython notebook tutorials for the work I'll have done.
-
-I would be able to devote 40 - 50 hours a week during the project, since I have no other big project devoted for the summer. My summer vacations start by 29 April and I'll not be engaged in vacations. My academic year would begin by July 17, but for the first month I would still be able to devote around 40 hours, since there would be no tests/exams.
+My summer vacation starts on 30th April. Hence, I will start coding a month earlier than the GSoC coding period, effectively giving me 4 months to complete the project. Though my classes start in mid July, it won't be an issue as I won't have any tests or exams then.
 
 ### Notes
 
   * I have no major commitments for this summer and I am positive that I will be able to contribute for about 40-50 hours a week for the project. I will try my best to learn as much as I can, during the project. 
   
   * I am very enthusiastic about my work being beneficial to other people in the open source  community. I'll keep on seeing the work done by me and fixing issues if they emerge in future.
-
