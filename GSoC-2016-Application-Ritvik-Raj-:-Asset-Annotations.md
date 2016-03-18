@@ -73,7 +73,7 @@ Every element of the UI will be a REST element.
 
 This is the core part of the project. The serialized vector graphic from the UI will be stored with an asset ID along with the relevant information (Title + JSON + Image + Comment) via Django models. A simple definition of the model class is shown: 
 
-```
+```python
 class Asset(models.Model):
     created = models.DateTimeField(auto_now_add=True)
     title = models.CharField(max_length=100, blank=True, default='')
