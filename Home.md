@@ -231,8 +231,7 @@ Similar process can be used to integrate other views with the Django Rest API.
 
 **Week 6 (27 June - 3 July)**
 
-**Goals**:  
-* Bullet 1
+**Goals**:
   * Adding & setting up relevant API endpoints    
   * Adding function-based views for handling HTML requests
 
