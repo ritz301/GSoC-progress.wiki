@@ -95,7 +95,7 @@ class AssetSerializer(serializers.ModelSerializer):
         fields = ('id', 'title', 'comments', 'json', 'pic')
 ```
 
-Next major milestone would be creating various much needed API endpoints to display the assets to the user. Since we want the drawing to be recreated by any client with the least amount of data transfer or storage, this would require URLs with particular endpoints (to specify transcode type, image size, image quality etc.). For example, to display annotation of size `256*256`, format `png` and type `interlaced` associated with assetID 2, the url would go something like:
+Next major milestone would be creating various much needed API endpoints to display the assets to the user. Since we want the drawing to be recreated by any client with the least amount of data transfer or storage, this would require URLs with particular endpoints (to specify transcode type, image size, image quality etc.). For example, to display asset image of size `256*256`, format `png` and type `interlaced` associated with assetID 2, the url would go something like:
 
     .../assets/2/image__png/256/256/interlaced
 
