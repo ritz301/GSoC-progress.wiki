@@ -204,7 +204,7 @@ Similar process can be used to integrate other views with the Django Rest API.
 **Goal**: Community Bonding
 
 * The principle focus in this period would be studying in detail the Django Project and other projects within Peragro. It'll also involve making notes and interacting with different contributors.
-* If possible, I would also start coding in this phase only, so that I get a head-start
+* If possible, I would also start coding in this phase only, so that I get a head-start.
 
 ##### Week 1 - Week 2 (23 May - 5 June)
 
