@@ -261,7 +261,7 @@ Similar process can be used to integrate other views with the Django Rest API.
 
 Continue working over the Django project forever. I'll love to see future implementations on it.
 
-My summer vacation starts on 30th April. Hence, I will start coding a month earlier than the GSoC coding period, effectively giving me 4 months to complete the project. Though my classes start in mid July, it won't be an issue as I won't have any tests or exams then.
+My summer vacation starts on 29th April. Hence, I will start coding a month earlier than the GSoC coding period, effectively giving me 4 months to complete the project. Though my classes start in mid July, it won't be an issue as I won't have any tests or exams then.
 
 ### Notes
 
