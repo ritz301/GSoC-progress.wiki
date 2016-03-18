@@ -88,7 +88,8 @@ class Asset(models.Model):
 	    super(Asset, self).save(*args, **kwargs)
 ```
 The first thing we need to get started on our Web API is to provide a way of serializing and deserializing the asset instances into representations such as `json`. We can do this by simply adding a serializer class as shown:
-```
+
+```python
 class AssetSerializer(serializers.ModelSerializer):
     class Meta:
         model = Asset
@@ -105,7 +106,7 @@ This will display only the image part of the asset. To display the complete asse
 
 Next comes the API endpoints required for handling `GET` and `POST` requests on assets (`.../assets/`). This can be handled by adding the following function-based view:
 
-```
+```python
 @csrf_exempt
 def asset_list(request):
     """
@@ -126,7 +127,7 @@ def asset_list(request):
 ```    
 Now for retrieving, updating or deleting a particular asset we require separate endpoints (like `.../assets/1`) handling the `GET`, `PUT` and `DELETE` requests. This can be handled by adding the following function-based view:
 
-```
+```python
 @csrf_exempt
 def asset_detail(request, pk):
     """
@@ -165,7 +166,7 @@ Templates can be implemented by adding a function-based view and rendering the c
 Below is a small script for displaying the image for the URL endpoint defined by the regex  `r'^assets/(?P<pk>[0-9]+)/cimage__(?P<type>(jpe?g|png|gif|bmp)+)/(?P<h>[0-9]+)/(?P<w>[0-9]+)$'` using templates: 
 
 
-```
+```python
 def cmod_image(request, pk=1, type="png", h="256", w="256"):
     try:
         asset = Asset.objects.get(pk=pk)
