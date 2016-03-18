@@ -240,8 +240,8 @@ Similar process can be used to integrate other views with the Django Rest API.
 **Week 7 - Week 8  (4 July - 17 July)**
 
 **Goals**:
- * Adding authentication & permissions    
- * Handling exceptional cases     
+   * Adding authentication & permissions    
+   * Handling exceptional cases     
 
 * Adding user authentication & permissions
 * Adding Admin Interface
@@ -254,7 +254,7 @@ Similar process can be used to integrate other views with the Django Rest API.
 * REST API & the view will be integrated as described in `Phase 3` 
 * Finishing/fixing bugs for existing features so far.
 
-* Week 11 - Week 13 (1 August - 22 August)
+**Week 11 - Week 13 (1 August - 22 August)**
 
 **Goal**: Software documentation & testing
 
