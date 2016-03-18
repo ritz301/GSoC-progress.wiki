@@ -211,7 +211,7 @@ Similar process can be used to integrate other views with the Django Rest API.
 
 * I'll create the general UI skeletal. It will have a basic design and will cover most of the front end functionalities.
 * The basic design will involve the Asset annotation preview and the Comments section. This work will be hosted on github by the end of this period.
-* I'll out from 29 May to 5 June on a vacation as informed in IRC. I'll cover the vacations job by the end of this period itself. 
+* I'll out from 29 May to 5 June on a vacation as informed on IRC. I'll cover the vacations job by the end of this period itself. 
 
 ##### Week 3 - Week 4 (6 June - 19 June)
 
