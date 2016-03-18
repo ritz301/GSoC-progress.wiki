@@ -35,13 +35,15 @@ I'm very much interested in web development and work as a Sub Head , Web team of
 
 I know how to use Git and Github. If I am stuck, I go to Google and always come back with a solution.
 
-#The Project  
+# The Project  
  
-##Motivation	   
+## Motivation	   
 
-……
+I'm fascinated by the idea about my work being beneficial to other people in the open source community. The first reason why I chose to work on this project is because it was aligned with my skills and interests. I started programming as a web developer and have developed numerous applications ever since. Besides, I have previously developed similar management systems which can be seen on my [github handle] (https://github.com/ritz301).    
+The software I'm going to develop will make the process of adding annotations along with additional notes really simple & flexible. While doing so, my experience with Shotgun annotation will complement my proficiency in designing skills.    
+Moreover, Peragro Django project is a generic Django application for project management. The scope application of this app is beyond Peragro.
 
-##The Plan & Prototype
+## The Plan & Prototype
 
 My work can be divided into three phases.
 
@@ -55,7 +57,7 @@ The structure of the UI will have two major sections:
 
  As you can infer, the user is allowed to draw strokes with a particular color and stroke size. The user can also select a background image to be saved with that drawn stroke. I have created a [**live demo**](http://ritz301.net23.net/test/test.html) of the mentioned as discussed on IRC.
 
- Also, there will be options which will specify the image format, size & type to be displayed in the assets preview. I can think of many more features to be added here. (Putting a text on the image, drawing a straight line, rectangle, circle etc.). 
+ Also, there will be options which will specify the image format, size & type to be displayed in the assets preview. I can think of many more features to be added here. (Putting a text on the image, drawing a straight line, rectangle, ellipse etc.). 
 
  In the live demo, I have also created options for *serializing* and *deserializing* the drawn annotation for now. It serializes the drawn strokes to JSON and displays the result and vice-versa. This will not be a part of the final UI (rather handled internally).
 
