@@ -47,7 +47,7 @@ Furthermore, the software developed is not only limited to peragro and can be ap
 
 ## The Plan & Prototype
 
-My work can be divided into three phases.
+Besides software documentation and testing, my work can be divided into three phases:
 
 #### Phase 1: Designing the User Interface
 The structure of the UI will have two major sections:
