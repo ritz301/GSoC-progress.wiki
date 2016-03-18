@@ -250,7 +250,7 @@ Similar process can be used to integrate other views with the Django Rest API.
 * REST API & the view will be integrated as described in `Phase 3` 
 * Finishing/fixing bugs for existing features so far.
 
-**Week 11 - Week 13 (1 August - 22 August)**
+####Week 11 - Week 13 (1 August - 22 August)**
 
 **Goal**: Software documentation & testing
 
