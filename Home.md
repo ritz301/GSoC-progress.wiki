@@ -194,7 +194,7 @@ Similar process can be used to integrate other views with the Django Rest API.
 
 #Timeline (Tentative)
 
-#### Community Bonding Period (April 22 - May 22)
+##### Community Bonding Period (April 22 - May 22)
 
 **Goal**: Community Bonding
 
@@ -202,7 +202,7 @@ Similar process can be used to integrate other views with the Django Rest API.
 
 * If possible, I would also start coding in this phase only, so that I get a head-start
 
-#### Week 1 - Week 2 (23 May - 5 June)
+##### Week 1 - Week 2 (23 May - 5 June)
 
 **Goal**: Creating the User Interface Skeletal
 
@@ -210,32 +210,32 @@ Similar process can be used to integrate other views with the Django Rest API.
 * The basic design will involve the Asset annotation preview and the Comments section. This work will be hosted on github by the end of this period.
 * I'll out from 29 May to 5 June on a vacation as informed in IRC. I'll cover this vacation work during this period itself. 
 
-#### Week 3 - Week 4 (6 June - 19 June)
+##### Week 3 - Week 4 (6 June - 19 June)
 
 **Goal**: Completing the User Interface design
 
 * This will basically involve putting all elements together in an elegant way.
 * It will probably involve the use of Materialize/Bootstrap CSS frameworks. This work will be hosted on github by the end of this week.
 
-#### Week 5 (20 June - 26 June)
+##### Week 5 (20 June - 26 June)
 
 **Goal**: Setup the Django model & Database
 
 * Backbone of the project.
 * This would involve setting up model & serializer classes in Peragro Django Project. 
 
-#### Mid term Evaluation
+##### Mid term Evaluation
 
 * A proper user interface with all front end functions working nicely.
 * API Backbone setup.
 
-#### Week 6 (27 June - 3 July)
+##### Week 6 (27 June - 3 July)
 
 **Goals**: Adding & setting up relevant API endpoints, Adding function-based views for handling HTML requests
 
 * In this period I'll be writing routing schemes for the root and the API as described in `Phase 2`. 
 
-#### Week 7 - Week 8  (4 July - 17 July)
+##### Week 7 - Week 8  (4 July - 17 July)
 
 **Goals**: Adding authentication & permissions, Handling exceptional cases   
 
@@ -243,14 +243,14 @@ Similar process can be used to integrate other views with the Django Rest API.
 * Adding Admin Interface
 * The work will be hosted on Github by the end of this week.
 
-#### Week 9 - Week 10  (18 July - 31 July)
+##### Week 9 - Week 10  (18 July - 31 July)
 
 **Goal**: Integration of the API & the UI
 
 * REST API & the view will be integrated as described in `Phase 3` 
 * Finishing/fixing bugs for existing features so far.
 
-#### Week 11 - Week 13 (1 August - 22 August)
+##### Week 11 - Week 13 (1 August - 22 August)
 
 **Goal**: Software documentation & testing
 
