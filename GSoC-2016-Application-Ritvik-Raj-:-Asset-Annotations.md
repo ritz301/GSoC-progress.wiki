@@ -260,6 +260,7 @@ Similar process can be used to integrate other views with the Django Rest API.
 
 * I will be writing the tests and documentation for every class and function I have implemented.
 * Buffer period
+* The final software will be hosted on github by the end of this period.
 
 ### Post GSoC    
 
