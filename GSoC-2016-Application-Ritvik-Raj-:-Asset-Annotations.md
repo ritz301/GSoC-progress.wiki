@@ -41,7 +41,7 @@ I know how to use Git and Github. If I am stuck, I go to Google and always come 
 
 I'm fascinated by the idea about my work being beneficial to other people in the open source community. The reason why I chose to work on this project is because it is well aligned with my skills and interests. I started programming as a web developer and have developed numerous applications ever since. Besides, I have previously developed similar management systems which can be seen on my [github handle] (https://github.com/ritz301). 
    
-The software I'm going to develop will make the process of adding annotations along with additional notes really simple & flexible. While doing so, my experience with Shotgun annotation will complement my proficiency in designing skills. In addition, the skills and experience I'm going to acquire during the process is unparalleled.
+The software I'm going to develop will make the process of adding annotations along with additional notes really simple and flexible. While doing so, my experience with Shotgun annotation will complement my proficiency in designing skills. In addition, the skills and experience I'm going to acquire during the process is unparalleled.
        
 Furthermore, the software developed is not only limited to peragro and can be applied in other fields as well. The Django project is a generic  application for project management. The scope and usage of this is beyond Peragro.
 
@@ -59,13 +59,13 @@ The structure of the UI will have two major sections:
 
  As you can infer, the user is allowed to draw strokes with a particular color and stroke size. The user can also select a background image to be saved with that drawn stroke. I have created a [**live demo**](http://ritz301.net23.net/test/test.html) of the mentioned as discussed on IRC.
 
- Also, there will be options which will specify the image format, size & type to be displayed in the assets preview. I can think of many more features to be added here. (Putting a text on the image, drawing a straight line, rectangle, ellipse etc.). 
+ Also, there will be options which will specify the image format, size and type to be displayed in the assets preview. I can think of many more features to be added here. (Putting a text on the image, drawing a straight line, rectangle, ellipse etc.). 
 
  In the live demo, I have also created options for *serializing* and *deserializing* the drawn annotation for now. It serializes the drawn strokes to JSON and displays the result and vice-versa. This will not be a part of the final UI (rather handled internally).
 
 * **Comments section**
 
- This will be a forum-like-structure where each comment is linked to an annotation which will be displayed on the annotation section when the user selects it. Above this, there will be a set actions user can perform before/after selecting a comment. ( `Add`, `Edit`, `Update`, `Delete` etc. ). The user will also be allowed to arrange the comments in chronological or in any desired order. Finally, this section will have a `Submit` button which will first validate & then send an `Ajax POST` request to the API endpoint `.../assets/` to make the changes in the Database. 
+ This will be a forum-like-structure where each comment is linked to an annotation which will be displayed on the annotation section when the user selects it. Above this, there will be a set actions user can perform before/after selecting a comment. ( `Add`, `Edit`, `Update`, `Delete` etc. ). The user will also be allowed to arrange the comments in chronological or in any desired order. Finally, this section will have a `Submit` button which will first validate and then send an `Ajax POST` request to the API endpoint `.../assets/` to make the changes in the Database. 
 
 Every element of the UI will be a REST element.
  
@@ -202,7 +202,7 @@ Similar process can be used to integrate other views with the Django Rest API.
 
 **Goal**: Community Bonding
 
-* The principle focus in this period would be studying in detail the Django Project & other projects within Peragro. It'll also involve making notes & interacting with different contributors.
+* The principle focus in this period would be studying in detail the Django Project and other projects within Peragro. It'll also involve making notes and interacting with different contributors.
 * If possible, I would also start coding in this phase only, so that I get a head-start
 
 ##### Week 1 - Week 2 (23 May - 5 June)
@@ -225,7 +225,7 @@ Similar process can be used to integrate other views with the Django Rest API.
 **Goal**: Setup the Django model & Database
 
 * Backbone of the project.
-* This would involve setting up model & serializer classes in Peragro Django Project. 
+* This would involve setting up model and serializer classes in Peragro Django Project. 
 
 ##### Mid term Evaluation
 
@@ -243,7 +243,7 @@ Similar process can be used to integrate other views with the Django Rest API.
 
 **Goals**: Adding authentication & permissions, Exception handling   
 
-* Adding user authentication & permissions
+* Adding user authentication and permissions
 * Adding Admin Interface
 * The work will be hosted on Github by the end of this week.
 
@@ -251,7 +251,7 @@ Similar process can be used to integrate other views with the Django Rest API.
 
 **Goal**: Integration of the API & the UI
 
-* REST API & the view will be integrated as described in `Phase 3` 
+* REST API and the view will be integrated as described in `Phase 3` 
 * Finishing/fixing bugs for existing features so far.
 
 ##### Week 11 - Week 13 (1 August - 22 August)
