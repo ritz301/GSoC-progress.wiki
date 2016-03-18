@@ -43,7 +43,7 @@ I'm fascinated by the idea about my work being beneficial to other people in the
    
 The software I'm going to develop will make the process of adding annotations along with additional notes really simple and flexible. While doing so, my experience with Shotgun annotations will complement my proficiency in designing skills. Also, the skills and experience I'm going to acquire during the process is unparalleled.
        
-Furthermore, the software developed is not only limited to peragro and can be applied in other fields as well. The Django project is a generic  application for project management. The scope and usage of this is beyond Peragro.
+Furthermore, the software developed is not only limited to peragro and can be applied in other fields as well. The Django project is a generic  application for project management. The scope and usage of this is beyond Peragro. This fact sways me even more.
 
 ## The Plan & Prototype
 
