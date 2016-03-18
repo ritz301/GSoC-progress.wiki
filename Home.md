@@ -231,9 +231,10 @@ Similar process can be used to integrate other views with the Django Rest API.
 
 ##### Week 6 (27 June - 3 July)
 
-**Goals**: Adding & setting up relevant API endpoints, Adding function-based views for handling HTML requests
+**Goal**: Adding & setting up relevant API endpoints
 
 * In this period I'll be writing routing schemes for the root and the API as described in `Phase 2`. 
+* Adding function-based views for handling HTML requests
 
 ##### Week 7 - Week 8  (4 July - 17 July)
 
