@@ -19,7 +19,7 @@
 **Email:** ritvik.raj.satya@gmail.com<br/>
 **IRC:** ritz301<br/>
 **Github:** [ritz301](https://www.github.com/ritz301)<br/>
-​**Blog:** http://blog.ritvikraj.in<br/>
+​**Blog:** http://ritzz301.blogspot.in/<br/>
 **Timezone:** IST (UTC +5:30)<br/>
 
 ## Personal Background
