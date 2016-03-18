@@ -209,8 +209,7 @@ Similar process can be used to integrate other views with the Django Rest API.
 
 **Goal**: Creating the User Interface Skeletal
 
-* I'll create the general UI skeletal. It will have a basic design and will cover most of the front end functionalities.
-* The basic design will involve the Asset annotation preview and the Comments section. This work will be hosted on github by the end of this period.
+* I'll create the general UI skeletal. It will have a basic design and will cover most of the front end functionalities as described in `Phase 1`.
 * I'll out from 29 May to 5 June on a vacation as informed in IRC. I'll cover the vacations job by the end of this period itself. 
 
 ##### Week 3 - Week 4 (6 June - 19 June)
@@ -218,7 +217,7 @@ Similar process can be used to integrate other views with the Django Rest API.
 **Goal**: Completing the User Interface design
 
 * This will basically involve putting all elements together in an elegant way.
-* It will probably involve the use of Materialize/Bootstrap CSS frameworks. This work will be hosted on github by the end of this week.
+* It will probably involve the use of Materialize/Bootstrap CSS frameworks. The work will be hosted on github by the end of this week.
 
 ##### Week 5 (20 June - 26 June)
 
