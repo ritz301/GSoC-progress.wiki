@@ -57,7 +57,7 @@ The structure of the UI will have two major sections:
 
  ![Asset annotation sample preview](http://ritz301.net23.net/test/anno1.jpg)
 
- As you can infer, the user is allowed to draw strokes with a particular color and stroke size. Additionally, the user can select a background image to be saved with that drawn stroke. I have created a [**live demo**](http://ritz301.net23.net/test/test.html) of the mentioned as discussed on IRC.
+ As you can infer, the user is allowed to draw strokes with a particular color and stroke size. Additionally, the user can select a background image to be saved with that drawn stroke. I have created a [**live demo**](http://ritz301.net23.net/test/test.html) of the mentioned as discussed in IRC.
 
  Further, there will be options which will specify the image format, size and type to be displayed in the assets preview. I can think of many more features to be added here. (Putting a text on the image, drawing a straight line, rectangle, ellipse etc.). 
 
@@ -152,10 +152,10 @@ def asset_detail(request, pk):
         asset.delete()
         return Response(status=status.HTTP_204_NO_CONTENT)
 ``` 
-I have created a [**live demo**](http://45.55.91.182:8080/) of the above mentioned as discussed on IRC using the default Django User interface. You can login as:    
+I have created a [**live demo**](http://45.55.91.182:8080/) of the above mentioned as discussed in IRC using the default Django User interface. You can login as:    
 `Username : user1`    
 `Password : password123`     
-to see the specific functions user is authorised to perform. It's sufficient to use the default `Django-admin` interface for the admin as discussed on IRC. So there is nothing much to do on admin part here.
+to see the specific functions user is authorised to perform. It's sufficient to use the default `Django-admin` interface for the admin as discussed in IRC. So there is nothing much to do on admin part here.
 
 #### Phase 3: Integration of the UI and the API
 
@@ -211,7 +211,7 @@ Similar process can be used to integrate other views with the Django Rest API.
 
 * I'll create the general UI skeletal. It will have a basic design and will cover most of the front end functionalities.
 * The basic design will involve the Asset annotation preview and the Comments section. This work will be hosted on github by the end of this period.
-* I'll out from 29 May to 5 June on a vacation as informed on IRC. I'll cover the vacations job by the end of this period itself. 
+* I'll out from 29 May to 5 June on a vacation as informed in IRC. I'll cover the vacations job by the end of this period itself. 
 
 ##### Week 3 - Week 4 (6 June - 19 June)
 
