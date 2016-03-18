@@ -272,6 +272,5 @@ My summer vacation starts on 29th April. Hence, I will start coding a month earl
 ### References
 
 * Asset annotation preview : http://ramkulkarni.com/blog/record-and-playback-drawing-in-html5-canvas-part-ii/
-* Asset annotation specifics: http://techslides.com/creating-and-exporting-svg-graphics-with-json-and-d3
 * Source code: https://github.com/peragro/django-project
 
