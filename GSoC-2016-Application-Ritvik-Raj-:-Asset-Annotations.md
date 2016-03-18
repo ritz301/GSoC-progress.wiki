@@ -271,6 +271,7 @@ My summer vacation starts on 29th April. Hence, I will start coding a month earl
 
 ### References
 
-* Asset annotation preview : http://ramkulkarni.com/blog/record-and-playback-drawing-in-html5-canvas-part-ii/
-* Source code: https://github.com/peragro/django-project
-
+* Shotgun annotations [1]: https://shotgunsoftware.com/ 
+* Shotgun annotations [2]: https://www.youtube.com/watch?v=A2xG7NgodMM&feature=youtu.be&t=1m11s
+* Asset annotation preview[3] : http://ramkulkarni.com/blog/record-and-playback-drawing-in-html5-canvas-part-ii/
+* Source code [4]: https://github.com/peragro/django-project
