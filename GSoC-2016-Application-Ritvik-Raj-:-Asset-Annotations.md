@@ -39,9 +39,11 @@ I know how to use Git and Github. If I am stuck, I go to Google and always come 
  
 ## Motivation	   
 
-I'm fascinated by the idea about my work being beneficial to other people in the open source community. The first reason why I chose to work on this project is because it was aligned with my skills and interests. I started programming as a web developer and have developed numerous applications ever since. Besides, I have previously developed similar management systems which can be seen on my [github handle] (https://github.com/ritz301).    
-The software I'm going to develop will make the process of adding annotations along with additional notes really simple & flexible. While doing so, my experience with Shotgun annotation will complement my proficiency in designing skills.    
-Moreover, Peragro Django project is a generic Django application for project management. The scope application of this app is beyond Peragro.
+I'm fascinated by the idea about my work being beneficial to other people in the open source community. The reason why I chose to work on this project is because it was aligned with my skills and interests. I started programming as a web developer and have developed numerous applications ever since. Besides, I have previously developed similar management systems which can be seen on my [github handle] (https://github.com/ritz301). 
+   
+The software I'm going to develop will make the process of adding annotations along with additional notes really simple & flexible. While doing so, my experience with Shotgun annotation will complement my proficiency in designing skills. In addition, the skills and experience I'm going to acquire during the process is unparalleled.
+       
+Furthermore, the software developed is not only limited to peragro and can be applied in other fields as well. The Django project is a generic  application for project management. The scope and usage of this is beyond Peragro.
 
 ## The Plan & Prototype
 
