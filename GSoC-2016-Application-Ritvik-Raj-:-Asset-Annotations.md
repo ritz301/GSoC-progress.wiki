@@ -57,15 +57,15 @@ The structure of the UI will have two major sections:
 
  ![Asset annotation sample preview](http://ritz301.net23.net/test/anno1.jpg)
 
- As you can infer, the user is allowed to draw strokes with a particular color and stroke size. The user can also select a background image to be saved with that drawn stroke. I have created a [**live demo**](http://ritz301.net23.net/test/test.html) of the mentioned as discussed on IRC.
+ As you can infer, the user is allowed to draw strokes with a particular color and stroke size. Additionally, the user can select a background image to be saved with that drawn stroke. I have created a [**live demo**](http://ritz301.net23.net/test/test.html) of the mentioned as discussed on IRC.
 
- Also, there will be options which will specify the image format, size and type to be displayed in the assets preview. I can think of many more features to be added here. (Putting a text on the image, drawing a straight line, rectangle, ellipse etc.). 
+ Further, there will be options which will specify the image format, size and type to be displayed in the assets preview. I can think of many more features to be added here. (Putting a text on the image, drawing a straight line, rectangle, ellipse etc.). 
 
  In the live demo, I have also created options for *serializing* and *deserializing* the drawn annotation for now. It serializes the drawn strokes to JSON and displays the result and vice-versa. This will not be a part of the final UI (rather handled internally).
 
 * **Comments section**
 
- This will be a forum-like-structure where each comment is linked to an annotation which will be displayed on the annotation section when the user selects it. Above this, there will be a set actions user can perform before/after selecting a comment ( `Add`, `Edit`, `Update`, `Delete` etc. ). The user will also be allowed to arrange the comments in any desired order (spatial, chronological or any custom order). Many more features can added here taking inspiration from Shotgun Software. Finally, this section will have a `Submit` button which will first validate and then send an `Ajax POST` request to the API endpoint `.../assets/` to make the changes in the Database. 
+ This will be a forum-like-structure where each comment is linked to an annotation which will be displayed on the annotation section when the user selects it. Above this, there will be a set actions user can perform before/after selecting a comment ( `Add`, `Edit`, `Update`, `Delete` etc. ). Plus, the user will be allowed to arrange the comments in any desired order (spatial, chronological or any custom order). Many more features can added here taking inspiration from Shotgun Software. Finally, this section will have a `Submit` button which will first validate and then send an `Ajax POST` request to the API endpoint `.../assets/` to make the changes in the Database. 
 
 Every element of the UI will be a REST element.
  
